@@ -6,6 +6,7 @@ import { useSlides } from '../../hooks/useSlides'
 import { SlideView } from './SlideView'
 import { BlankOverlay } from './BlankOverlay'
 import { ListEditorOverlay } from './ListEditorOverlay'
+import { PresentationFooter } from './PresentationFooter'
 
 type BlankMode = 'none' | 'black' | 'white'
 
@@ -196,6 +197,14 @@ export function Presentation({ initialIndex, onExit }: { initialIndex: number; o
         fontFamily={fontFamily}
         showChords={showChords}
       />
+      {blankMode === 'none' && songs.length > 0 && (
+        <PresentationFooter
+          songNumber={songIndex + 1}
+          songCount={songs.length}
+          pageNumber={slideIndex + 1}
+          pageCount={Math.max(1, slides.length)}
+        />
+      )}
       {blankMode !== 'none' && <BlankOverlay mode={blankMode} />}
       {listEditorOpen && (
         <ListEditorOverlay

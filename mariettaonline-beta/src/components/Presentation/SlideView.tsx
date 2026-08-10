@@ -29,6 +29,9 @@ export function SlideView({
               line.blockStart ? 'slide-view__line--block-start' : ''
             }`}
           >
+            {line.blockStart && line.verseNumber !== undefined && (
+              <div className="slide-view__verse-number">{line.verseNumber}</div>
+            )}
             <div className="slide-view__line-inner">
               {showChords && line.chords && <div className="slide-view__chords">{line.chords}</div>}
               <div className="slide-view__lyric">{line.text}</div>

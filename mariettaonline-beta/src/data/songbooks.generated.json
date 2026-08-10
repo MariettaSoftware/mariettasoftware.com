@@ -14612,16 +14612,12 @@
         "bookId": "sunday-school-songs",
         "number": 300,
         "title": "Hee Nay Ma Tov",
+        "wordsAndMusic": "O. Ken Karange",
+        "copyright": "Unknown",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  O. Ken Karange"
-              },
-              {
-                "text": "Copyright: Unknown"
-              },
               {
                 "text": "Em  AM           Em"
               },
@@ -14755,22 +14751,14 @@
         "bookId": "sunday-school-songs",
         "number": 302,
         "title": "It Is Good",
+        "melody": "Unknown",
+        "wordsAndMusic": "Paul Wilbur",
+        "copyright": "1985 Integrity's Hosanna! Music",
+        "ccli": "222069",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Paul Wilbur"
-              },
-              {
-                "text": "Melody: Unknown"
-              },
-              {
-                "text": "Copyright:  \t 1985 Integrity's Hosanna! Music"
-              },
-              {
-                "text": "CCLI:222069"
-              },
               {
                 "chords": "Am                       Dm",
                 "text": "It is good to praise the Lord"
@@ -14927,19 +14915,13 @@
         "bookId": "sunday-school-songs",
         "number": 304,
         "title": "He is My Defense",
+        "wordsAndMusic": "Marty Goetz",
+        "copyright": "1986 Singin' In The Reign Music (Admin. by Music Services)",
+        "ccli": "321427",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  Marty Goetz"
-              },
-              {
-                "text": "Copyright:  1986 Singin' In The Reign Music (Admin. by Music Services)"
-              },
-              {
-                "text": "CCLI: 321427"
-              },
               {
                 "chords": "Em                 A     Am        Em",
                 "text": "My soul waits Thou only, only upon God,"
@@ -14999,19 +14981,13 @@
         "bookId": "sunday-school-songs",
         "number": 305,
         "title": "In Your Holy Sanctuary",
+        "wordsAndMusic": "Jeremy Storch",
+        "copyright": "1987 Jeremy Storch (Admin. by Tabernacle of Praise Ministries)",
+        "ccli": "823468",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Jeremy Storch"
-              },
-              {
-                "text": "Copyright: 1987 Jeremy Storch (Admin. by Tabernacle of Praise Ministries)"
-              },
-              {
-                "text": "CCLI: 823468"
-              },
               {
                 "chords": "        Am   Dm     Am",
                 "text": "In Your Holy Sanctuary"
@@ -15592,19 +15568,13 @@
         "bookId": "sunday-school-songs",
         "number": 312,
         "title": "Arise, O Lord",
+        "wordsAndMusic": "Paul Wilbur",
+        "copyright": "1997 Integrity's Hosanna! Music",
+        "ccli": "222715",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Paul Wilbur"
-              },
-              {
-                "text": "Copyright: 1997 Integrity's Hosanna! Music"
-              },
-              {
-                "text": "CCLI: 222715"
-              },
               {
                 "chords": "Em      D           C",
                 "text": "O Lord, many are my foes"
@@ -15676,21 +15646,10 @@
         "bookId": "sunday-school-songs",
         "number": 313,
         "title": "Be Still My Soul In you I rest",
+        "wordsAndMusic": "Kari Jobe",
+        "copyright": "TBD",
+        "ccli": "TBD",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words and Music: Kari Jobe"
-              },
-              {
-                "text": "Copyright: TBD"
-              },
-              {
-                "text": "CCLI: TBD"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -15827,21 +15786,10 @@
         "bookId": "sunday-school-songs",
         "number": 332,
         "title": "Blessed Be Your Name",
+        "words": "Chris Tomlin",
+        "melody": "Matt Redman",
+        "copyright": "� 2002 ThankYou Music",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Chris Tomlin"
-              },
-              {
-                "text": "Melody:  Matt Redman"
-              },
-              {
-                "text": "Copyright:  � 2002 ThankYou Music"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -16231,19 +16179,13 @@
         "bookId": "young-peoples-songs",
         "number": 4,
         "title": "Arise, O Lord",
+        "wordsAndMusic": "Paul Wilbur",
+        "copyright": "1997 Integrity's Hosanna! Music",
+        "ccli": "222715",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Paul Wilbur"
-              },
-              {
-                "text": "Copyright: 1997 Integrity's Hosanna! Music"
-              },
-              {
-                "text": "CCLI: 222715"
-              },
               {
                 "chords": "Em      D           C",
                 "text": "O Lord, many are my foes"
@@ -16562,16 +16504,12 @@
         "bookId": "young-peoples-songs",
         "number": 8,
         "title": "Benediction Song",
+        "wordsAndMusic": "Timothy James Meaney",
+        "copyright": "� 2000 Timothy James All rights reserved. International copyright secured.",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:Timothy James Meaney"
-              },
-              {
-                "text": "Copyright: � 2000 Timothy James All rights reserved. International copyright secured."
-              },
               {
                 "text": "CCLI#:1756003"
               },
@@ -17160,18 +17098,9 @@
         "bookId": "young-peoples-songs",
         "number": 16,
         "title": "El Shaddai",
+        "wordsAndMusic": "Michael Card & John W. Thompson",
+        "copyright": "Word Music Group",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words and Music: Michael Card & John W. Thompson"
-              },
-              {
-                "text": "Copyright: Word Music Group"
-              }
-            ]
-          },
           {
             "type": "chorus",
             "lines": [
@@ -17284,13 +17213,11 @@
         "bookId": "young-peoples-songs",
         "number": 17,
         "title": "Enough",
+        "wordsAndMusic": "Chris Tomlin",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  Chris Tomlin"
-              },
               {
                 "text": "You are my supply"
               },
@@ -17468,16 +17395,12 @@
         "bookId": "young-peoples-songs",
         "number": 19,
         "title": "Every Move I Make",
+        "wordsAndMusic": "David Ruis",
+        "copyright": "� 1996 Vineyard Music",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:David Ruis"
-              },
-              {
-                "text": "Copyright: � 1996 Vineyard Music"
-              },
               {
                 "text": "CCLI#: 1595726"
               },
@@ -17909,13 +17832,11 @@
         "bookId": "young-peoples-songs",
         "number": 24,
         "title": "Forever I Will Be Yours",
+        "wordsAndMusic": "Greg Fadness",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Greg Fadness"
-              },
               {
                 "chords": "G        Em             C           D",
                 "text": "Heavenly Father, I come before you,"
@@ -18074,14 +17995,12 @@
         "bookId": "young-peoples-songs",
         "number": 26,
         "title": "Give Us Clean Hands",
+        "wordsAndMusic": "Charlie Hall",
         "copyright": "�1997 Generation Music",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:Charlie Hall"
-              },
               {
                 "chords": "G                  D/F#",
                 "text": "We bow our hearts, we bend our knees"
@@ -18252,19 +18171,13 @@
         "bookId": "young-peoples-songs",
         "number": 29,
         "title": "He is My Defense",
+        "wordsAndMusic": "Marty Goetz",
+        "copyright": "1986 Singin' In The Reign Music (Admin. by Music Services)",
+        "ccli": "321427",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  Marty Goetz"
-              },
-              {
-                "text": "Copyright:  1986 Singin' In The Reign Music (Admin. by Music Services)"
-              },
-              {
-                "text": "CCLI: 321427"
-              },
               {
                 "chords": "Em                 A     Am        Em",
                 "text": "My soul waits Thou only, only upon God,"
@@ -18383,16 +18296,12 @@
         "bookId": "young-peoples-songs",
         "number": 31,
         "title": "The Heart of Worship",
+        "wordsAndMusic": "Matt Redman",
+        "copyright": "� 1997 Thankyou Music (Admin. by EMI Christian Music Publishing) All rights reserved. International copyright secured.",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:Matt Redman"
-              },
-              {
-                "text": "Copyright: � 1997 Thankyou Music (Admin. by EMI Christian Music Publishing) All rights reserved. International copyright secured."
-              },
               {
                 "text": "CCLI#:2296522"
               },
@@ -18495,6 +18404,8 @@
         "bookId": "young-peoples-songs",
         "number": 32,
         "title": "Here I am to Worship",
+        "wordsAndMusic": "Tim Hughes",
+        "copyright": "� 2000 Kingsway's Thankyou Music",
         "sections": [
           {
             "type": "verse",
@@ -18583,12 +18494,6 @@
               {
                 "chords": "               F#m         E    A",
                 "text": "To see my sin upon that cross (3x)"
-              },
-              {
-                "text": "Words and Music:Tim Hughes"
-              },
-              {
-                "text": "Copyright: � 2000 Kingsway's Thankyou Music"
               }
             ]
           }
@@ -18651,16 +18556,12 @@
         "bookId": "young-peoples-songs",
         "number": 34,
         "title": "Hungry",
+        "wordsAndMusic": "Kathryn Scott",
+        "copyright": "� 1999",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:Kathryn Scott"
-              },
-              {
-                "text": "Copyright: � 1999"
-              },
               {
                 "chords": "E             C#m           B             A",
                 "text": "Hungry I come to  you for I know You satisfy"
@@ -18950,6 +18851,8 @@
         "bookId": "young-peoples-songs",
         "number": 38,
         "title": "I Love You, Lord",
+        "wordsAndMusic": "Laurie Klein",
+        "copyright": "� 1978, 1980 House of Mercy Music (Maranatha! Music [Admin. by the Copyright Company]) All rights reserved. International copyright secured.",
         "sections": [
           {
             "type": "verse",
@@ -18983,12 +18886,6 @@
                 "text": "In Your ear"
               },
               {
-                "text": "Words and Music:Laurie Klein"
-              },
-              {
-                "text": "Copyright: � 1978, 1980 House of Mercy Music (Maranatha! Music [Admin. by the Copyright Company]) All rights reserved. International copyright secured."
-              },
-              {
                 "text": "CCLI#:844980"
               }
             ]
@@ -19000,6 +18897,8 @@
         "bookId": "young-peoples-songs",
         "number": 39,
         "title": "I Will Not Be Shaken",
+        "wordsAndMusic": "Norm Strauss",
+        "copyright": "� 1997 Mercy / Vineyard Publishing (Admin. by Music Services) All rights reserved. International copyright secured.",
         "sections": [
           {
             "type": "verse",
@@ -19090,12 +18989,6 @@
               {
                 "chords": "              E",
                 "text": "I will not be shaken!"
-              },
-              {
-                "text": "Words and Music: Norm Strauss"
-              },
-              {
-                "text": "Copyright: � 1997 Mercy / Vineyard Publishing (Admin. by Music Services) All rights reserved. International copyright secured."
               },
               {
                 "text": "CCLI#:1352419"
@@ -19620,16 +19513,12 @@
         "bookId": "young-peoples-songs",
         "number": 47,
         "title": "Hee Nay Ma Tov",
+        "wordsAndMusic": "O. Ken Karange",
+        "copyright": "Unknown",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  O. Ken Karange"
-              },
-              {
-                "text": "Copyright: Unknown"
-              },
               {
                 "text": "Em  AM           Em"
               },
@@ -19706,19 +19595,13 @@
         "bookId": "young-peoples-songs",
         "number": 48,
         "title": "In Your Holy Sanctuary",
+        "wordsAndMusic": "Jeremy Storch",
+        "copyright": "1987 Jeremy Storch (Admin. by Tabernacle of Praise Ministries)",
+        "ccli": "823468",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Jeremy Storch"
-              },
-              {
-                "text": "Copyright: 1987 Jeremy Storch (Admin. by Tabernacle of Praise Ministries)"
-              },
-              {
-                "text": "CCLI: 823468"
-              },
               {
                 "chords": "        Am   Dm     Am",
                 "text": "In Your Holy Sanctuary"
@@ -19811,22 +19694,14 @@
         "bookId": "young-peoples-songs",
         "number": 49,
         "title": "It Is Good",
+        "melody": "Unknown",
+        "wordsAndMusic": "Paul Wilbur",
+        "copyright": "1985 Integrity's Hosanna! Music",
+        "ccli": "222069",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Paul Wilbur"
-              },
-              {
-                "text": "Melody: Unknown"
-              },
-              {
-                "text": "Copyright:  \t 1985 Integrity's Hosanna! Music"
-              },
-              {
-                "text": "CCLI:222069"
-              },
               {
                 "chords": "Am                       Dm",
                 "text": "It is good to praise the Lord"
@@ -19896,6 +19771,8 @@
         "bookId": "young-peoples-songs",
         "number": 50,
         "title": "It is You, Lord",
+        "wordsAndMusic": "John W. Thompson & Randy Scruggs",
+        "copyright": "� 1982 Whole Armor Publishing  / Full Armor Music",
         "sections": [
           {
             "type": "verse",
@@ -19928,12 +19805,6 @@
               },
               {
                 "text": "Take away all my sin"
-              },
-              {
-                "text": "Words and Music: John W. Thompson & Randy Scruggs"
-              },
-              {
-                "text": "Copyright:� 1982 Whole Armor Publishing  / Full Armor Music"
               }
             ]
           }
@@ -20003,6 +19874,8 @@
         "bookId": "young-peoples-songs",
         "number": 52,
         "title": "Jesus, Lover of My Soul",
+        "wordsAndMusic": "Paul Oakley",
+        "copyright": "� 1995 EMI Christian Music, Kingsway's Thankyou Music",
         "sections": [
           {
             "type": "verse",
@@ -20076,12 +19949,6 @@
               {
                 "chords": "    G            C             D  Dsus  D",
                 "text": "And I will spend eternity with You"
-              },
-              {
-                "text": "Words and Music: Paul Oakley"
-              },
-              {
-                "text": "Copyright: � 1995 EMI Christian Music, Kingsway's Thankyou Music"
               },
               {
                 "text": "CCLI#: 1545484"
@@ -20398,6 +20265,8 @@
         "bookId": "young-peoples-songs",
         "number": 57,
         "title": "Meet With Me",
+        "wordsAndMusic": "Lamont Hiebert",
+        "copyright": "� 1999 Maranatha Music",
         "sections": [
           {
             "type": "verse",
@@ -20437,12 +20306,6 @@
               {
                 "chords": "           G/B        C             D         G",
                 "text": "Won't You come, won't You come, and fill this place"
-              },
-              {
-                "text": "Words and Music:Lamont Hiebert"
-              },
-              {
-                "text": "Copyright: � 1999 Maranatha Music"
               }
             ]
           }
@@ -20453,6 +20316,8 @@
         "bookId": "young-peoples-songs",
         "number": 58,
         "title": "My Life is in You, Lord",
+        "wordsAndMusic": "Daniel Gardner",
+        "copyright": "� 1986 Integrity Music",
         "sections": [
           {
             "type": "verse",
@@ -20496,12 +20361,6 @@
               {
                 "chords": "  F         Am7         D   C   G",
                 "text": "All of my hope is in you!   -   -"
-              },
-              {
-                "text": "Words and Music:Daniel Gardner"
-              },
-              {
-                "text": "Copyright: � 1986 Integrity Music"
               },
               {
                 "text": "CCLI#: 17315"
@@ -20902,6 +20761,8 @@
         "bookId": "young-peoples-songs",
         "number": 65,
         "title": "Pour Out My Heart",
+        "wordsAndMusic": "Craig Musseau",
+        "copyright": "� 1995 Mercy / Vineyard Publishing",
         "sections": [
           {
             "type": "verse",
@@ -20971,12 +20832,6 @@
               },
               {
                 "text": "Say that You're wonderful"
-              },
-              {
-                "text": "Words and Music:Craig Musseau"
-              },
-              {
-                "text": "Copyright: � 1995 Mercy / Vineyard Publishing"
               },
               {
                 "text": "CCLI#:1346975"
@@ -21122,13 +20977,11 @@
         "bookId": "young-peoples-songs",
         "number": 67,
         "title": "Refiner's Fire",
+        "wordsAndMusic": "Brian Doerksen",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  Brian Doerksen"
-              },
               {
                 "chords": "D    A      Bm",
                 "text": "Purify my heart"
@@ -21208,6 +21061,8 @@
         "bookId": "young-peoples-songs",
         "number": 68,
         "title": "Step By Step",
+        "wordsAndMusic": "Beaker",
+        "copyright": "�1991 BMG Songs, Inc.",
         "sections": [
           {
             "type": "verse",
@@ -21245,12 +21100,6 @@
               {
                 "chords": "           C                    G",
                 "text": "And I will follow You all of my days."
-              },
-              {
-                "text": "Copyright: �1991 BMG Songs, Inc."
-              },
-              {
-                "text": "Words and Music:  Beaker"
               }
             ]
           }
@@ -21376,15 +21225,9 @@
         "bookId": "young-peoples-songs",
         "number": 71,
         "title": "Stir in Me",
+        "wordsAndMusic": "Todd Proctor",
+        "copyright": "�2000 Deeper Music All rights reserved. International copyright secured.",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words and Music: Todd Proctor"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -21424,9 +21267,6 @@
               {
                 "chords": "B         C#m     A",
                 "text": "I come to worship you, oh Lord."
-              },
-              {
-                "text": "Copyright: �2000 Deeper Music All rights reserved. International copyright secured."
               },
               {
                 "text": "CCLI#: 2731678"
@@ -21845,13 +21685,12 @@
         "bookId": "young-peoples-songs",
         "number": 77,
         "title": "We Fall Down",
+        "wordsAndMusic": "Chris Tomlin",
+        "copyright": "� 1998 Worship Together",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Chris Tomlin"
-              },
               {
                 "chords": "E",
                 "text": "We fall down"
@@ -21892,9 +21731,6 @@
               {
                 "chords": "         E",
                 "text": "Is the Lamb"
-              },
-              {
-                "text": "Copyright: � 1998 Worship Together"
               },
               {
                 "text": "CCLI#: 2437367"
@@ -21970,13 +21806,11 @@
         "bookId": "young-peoples-songs",
         "number": 79,
         "title": "Word of God Speak",
+        "wordsAndMusic": "Mercy Me",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music: Mercy Me"
-              },
               {
                 "text": "I'm finding myself at a loss for words"
               },
@@ -22365,18 +22199,9 @@
         "bookId": "young-peoples-songs",
         "number": 84,
         "title": "Wonderful Merciful Savior",
+        "wordsAndMusic": "Selah",
+        "capo": "3",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words and Music: Selah"
-              },
-              {
-                "text": "Capo: 3"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -22468,18 +22293,9 @@
         "bookId": "young-peoples-songs",
         "number": 85,
         "title": "The Perfect Wisdom of Our God",
+        "words": "Keith Getty, Stuart Townend",
+        "copyright": "ThankYou Music",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Keith Getty, Stuart Townend"
-              },
-              {
-                "text": "Copyright: ThankYou Music"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -23336,16 +23152,12 @@
         "bookId": "young-peoples-songs",
         "number": 101,
         "title": "In the Shaddow of Your Wings",
+        "wordsAndMusic": "Debbie McNiel and Cathy Spur",
+        "copyright": "Maranatha Music",
         "sections": [
           {
             "type": "verse",
             "lines": [
-              {
-                "text": "Words and Music:  Debbie McNiel and Cathy Spur"
-              },
-              {
-                "text": "Copyright:  Maranatha Music"
-              },
               {
                 "chords": "  Em                C",
                 "text": "I WILL DWELL IN THE SHADOW OF YOUR WINGS,"
@@ -23654,10 +23466,12 @@
               {
                 "chords": "F                             G   F     G",
                 "text": "Won through Your selfless love."
-              },
-              {
-                "text": "FINAL CHORUS:"
-              },
+              }
+            ]
+          },
+          {
+            "type": "chorus",
+            "lines": [
               {
                 "chords": "Em           F        G       C",
                 "text": "This, the pow'r of the cross:"
@@ -23685,21 +23499,10 @@
         "bookId": "young-peoples-songs",
         "number": 330,
         "title": "Amazing Grace (My Chains are Gone)",
+        "words": "Chris Tomlin",
+        "melody": "William Walker",
+        "copyright": "� 2006 worshiptogether.com Songs/sixsteps Music, Vamos Publishing, admin.",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Chris Tomlin"
-              },
-              {
-                "text": "Melody:  William Walker"
-              },
-              {
-                "text": "Copyright: � 2006 worshiptogether.com Songs/sixsteps Music, Vamos Publishing, admin."
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -23784,21 +23587,10 @@
         "bookId": "young-peoples-songs",
         "number": 331,
         "title": "At the Cross (Love Ran Red)",
+        "words": "Chris Tomlin",
+        "melody": "Chris Tomlin",
+        "copyright": "� Countless Wonder Publishing, Fots Music, McKittrick Music, Universal Music - Brentwood Benson Songs, Atlas Mountain Songs,S. D. G. Publishing, Said and Done Music, sixteps Music, Sixsteps Songs, Thankyou Music, Worship Together Music, worshipteogether.com songs (Admin. Capital CMG Publishing, Brentwood-Benson Music Publishing, Inc.)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Chris Tomlin"
-              },
-              {
-                "text": "Melody:  Chris Tomlin"
-              },
-              {
-                "text": "Copyright: � Countless Wonder Publishing, Fots Music, McKittrick Music, Universal Music - Brentwood Benson Songs, Atlas Mountain Songs,S. D. G. Publishing, Said and Done Music, sixteps Music, Sixsteps Songs, Thankyou Music, Worship Together Music, worshipteogether.com songs (Admin. Capital CMG Publishing, Brentwood-Benson Music Publishing, Inc.)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -23932,21 +23724,10 @@
         "bookId": "young-peoples-songs",
         "number": 333,
         "title": "Good Good Father",
+        "words": "Chris Tomlin",
+        "melody": "Anthony Brown",
+        "copyright": "� 2014 Capital CMG Paragon, Common Hymnal Publishing, Housefires Sounds, sixsteps Music, Tony Brown Publishing Designee, Vamos Publishing, worshiptogether.com songs (admin. Capital CMG Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Chris Tomlin"
-              },
-              {
-                "text": "Melody:   Anthony Brown"
-              },
-              {
-                "text": "Copyright:   � 2014 Capital CMG Paragon, Common Hymnal Publishing, Housefires Sounds, sixsteps Music, Tony Brown Publishing Designee, Vamos Publishing, worshiptogether.com songs (admin. Capital CMG Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24097,21 +23878,10 @@
         "bookId": "young-peoples-songs",
         "number": 335,
         "title": "How Great is Our God",
+        "words": "Chris Tomlin",
+        "melody": "Chris Tomlin",
+        "copyright": "� Coypyright 2004 Alletrop Music (BMI)(admin. by Music Services, Inc.)/woshiptogether.com Songs/sixsteps Music (ASCAP)(both admin. by EMI CMG Publishing).",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Chris Tomlin"
-              },
-              {
-                "text": "Melody: Chris Tomlin"
-              },
-              {
-                "text": "Copyright: � Coypyright 2004 Alletrop Music (BMI)(admin. by Music Services, Inc.)/woshiptogether.com Songs/sixsteps Music (ASCAP)(both admin. by EMI CMG Publishing)."
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24199,21 +23969,10 @@
         "bookId": "young-peoples-songs",
         "number": 336,
         "title": "Whom Shall I Fear (God of Angel Armies)",
+        "words": "Chris Tomlin",
+        "melody": "Chris Tomlin",
+        "copyright": "� 2012 S. D. G. Publishing, McTyeire Music, Worship Together Music, Alletrop Music (admin. Capitol CMG Publishing, Music Services Inc.)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Chris Tomlin"
-              },
-              {
-                "text": "Melody: Chris Tomlin"
-              },
-              {
-                "text": "Copyright:   � 2012 S. D. G. Publishing, McTyeire Music, Worship Together Music, Alletrop Music (admin. Capitol CMG Publishing, Music Services Inc.)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24399,21 +24158,10 @@
         "bookId": "young-peoples-songs",
         "number": 337,
         "title": "Is He Worthy",
+        "words": "Chris Tomlin",
+        "melody": "Andrew Peterson",
+        "copyright": "� 2018 Capitol CMG Genesis, Vamos Publishing, Jakedog Music, Capitol CMG Genesis, Junkbox Music (admin. Capitol CMG Publishing, Music Services,Inc., The Bicycle music company, Inc.)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Chris Tomlin"
-              },
-              {
-                "text": "Melody: Andrew Peterson"
-              },
-              {
-                "text": "Copyright:  � 2018 Capitol CMG Genesis, Vamos Publishing, Jakedog Music, Capitol CMG Genesis, Junkbox Music (admin. Capitol CMG Publishing, Music Services,Inc., The Bicycle music company, Inc.)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24603,21 +24351,10 @@
         "bookId": "young-peoples-songs",
         "number": 338,
         "title": "O Come To the Altar",
+        "words": "Elevation Worship",
+        "melody": "Elevation Worship",
+        "copyright": "� 2015 Music by Elevation Worship Publishing (admin. Essential Music Publighint LLC)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Elevation Worship"
-              },
-              {
-                "text": "Melody: Elevation Worship"
-              },
-              {
-                "text": "Copyright:  � 2015 Music by Elevation Worship Publishing (admin. Essential Music Publighint LLC)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24705,21 +24442,10 @@
         "bookId": "young-peoples-songs",
         "number": 339,
         "title": "Broken Vessels (Amazing Grace)",
+        "words": "Joel Houston",
+        "melody": "Joel Houston",
+        "copyright": "� 2014 Hillsong Music Publishing (admin Capitol CMG Publishing); � 2014 Hillsong Music Publishing (admin. by CapitolCMG Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Joel Houston"
-              },
-              {
-                "text": "Melody: Joel Houston"
-              },
-              {
-                "text": "Copyright:  � 2014 Hillsong Music Publishing (admin Capitol CMG Publishing); � 2014 Hillsong Music Publishing (admin. by CapitolCMG Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24828,21 +24554,10 @@
         "bookId": "young-peoples-songs",
         "number": 340,
         "title": "Lead Me To The Cross",
+        "words": "Brooke Fraser",
+        "melody": "Brooke Fraser",
+        "copyright": "� 2006 Hillsong Music Publishing (admin. Capitol CMG Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Brooke Fraser"
-              },
-              {
-                "text": "Melody:  Brooke Fraser"
-              },
-              {
-                "text": "Copyright:  � 2006 Hillsong Music Publishing (admin. Capitol CMG Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -24922,21 +24637,10 @@
         "bookId": "young-peoples-songs",
         "number": 341,
         "title": "Man  of Sorrows",
+        "words": "Brooke Fraser",
+        "melody": "Brooke Fraser",
+        "copyright": "� 2012 Hillsong Music Publishing (admin. Capitol CMG Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Brooke Fraser"
-              },
-              {
-                "text": "Melody:  Brooke Fraser"
-              },
-              {
-                "text": "Copyright: � 2012 Hillsong Music Publishing (admin. Capitol CMG Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25054,21 +24758,10 @@
         "bookId": "young-peoples-songs",
         "number": 342,
         "title": "What A Beautiful Name",
+        "words": "Brooke Ligertwood",
+        "melody": "Ben Fielding",
+        "copyright": "� 2016 Hillsong Music Publishign (admin. Capitol CMG Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Brooke Ligertwood"
-              },
-              {
-                "text": "Melody:  Ben Fielding"
-              },
-              {
-                "text": "Copyright: � 2016 Hillsong Music Publishign (admin. Capitol CMG Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25188,21 +24881,10 @@
         "bookId": "young-peoples-songs",
         "number": 343,
         "title": "Lord I Need You",
+        "words": "Matt Maher",
+        "melody": "Matt Maher",
+        "copyright": "� 2011 sixsteps Music, Sweater Weather Music, Thankyou Music, Valley of Songs Music, worshiptogethersongs.com songs (admin. Capitol CMG Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Matt Maher"
-              },
-              {
-                "text": "Melody:  Matt Maher"
-              },
-              {
-                "text": "Copyright:  � 2011 sixsteps Music, Sweater Weather Music, Thankyou Music, Valley of Songs Music, worshiptogethersongs.com songs (admin. Capitol CMG Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25319,21 +25001,10 @@
         "bookId": "young-peoples-songs",
         "number": 344,
         "title": "One Thing Remains (Your Love Never Fails)",
+        "words": "Brian Johnson",
+        "melody": "Brian Johnson",
+        "copyright": "� 2010 ChristaJoy Music Publishing, Mercy/Vineyard Publishing,Bethel Music Publishing (admin. Vineyard Music USA, Bethel Music Publishing)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Brian Johnson"
-              },
-              {
-                "text": "Melody:  Brian Johnson"
-              },
-              {
-                "text": "Copyright: � 2010 ChristaJoy Music Publishing, Mercy/Vineyard Publishing,Bethel Music Publishing (admin. Vineyard Music USA, Bethel Music Publishing)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25421,21 +25092,10 @@
         "bookId": "young-peoples-songs",
         "number": 345,
         "title": "No Longer Slaves",
+        "words": "Brian Johnson",
+        "melody": "Brian Johnson",
+        "copyright": "� 2014 Bethel Music Publishing",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words:  Brian Johnson"
-              },
-              {
-                "text": "Melody:  Brian Johnson"
-              },
-              {
-                "text": "Copyright:  � 2014 Bethel Music Publishing"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25628,21 +25288,10 @@
         "bookId": "young-peoples-songs",
         "number": 347,
         "title": "All I Have is Christ",
+        "words": "Jordan Kauflin",
+        "melody": "Jordan Kauflin",
+        "copyright": "� 2009 Sovereign Grace Praise (BMI)",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Jordan Kauflin"
-              },
-              {
-                "text": "Melody: Jordan Kauflin"
-              },
-              {
-                "text": "Copyright: � 2009 Sovereign Grace Praise (BMI)"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25726,21 +25375,10 @@
         "bookId": "young-peoples-songs",
         "number": 348,
         "title": "All to Jesus, I Surrender",
+        "words": "Judson W. Van DeVenter",
+        "melody": "Winfield S. Weeden",
+        "copyright": "Public Domain",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Judson W. Van DeVenter"
-              },
-              {
-                "text": "Melody: Winfield S. Weeden"
-              },
-              {
-                "text": "Copyright: Public Domain"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25824,21 +25462,10 @@
         "bookId": "young-peoples-songs",
         "number": 349,
         "title": "Ancient of Days",
+        "words": "Jesse Reeves, Jonny Robinson, Michael Farren, Rich Thompson",
+        "melody": "Jesse Reeves, Jonny Robinson, Michael Farren, Rich Thompson",
+        "copyright": "� Copyright 1992 Integrity�s Hosanna! Music",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Jesse Reeves, Jonny Robinson, Michael Farren, Rich Thompson"
-              },
-              {
-                "text": "Melody: Jesse Reeves, Jonny Robinson, Michael Farren, Rich Thompson"
-              },
-              {
-                "text": "Copyright: � Copyright 1992 Integrity�s Hosanna! Music"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [
@@ -25974,21 +25601,10 @@
         "bookId": "young-peoples-songs",
         "number": 350,
         "title": "Be Still",
+        "words": "Derrick Morgan",
+        "melody": "Derrick Morgan",
+        "copyright": "� Hillsong Publishing, Hillsong Music Publishing Australia",
         "sections": [
-          {
-            "type": "verse",
-            "lines": [
-              {
-                "text": "Words: Derrick Morgan"
-              },
-              {
-                "text": "Melody: Derrick Morgan"
-              },
-              {
-                "text": "Copyright:� Hillsong Publishing, Hillsong Music Publishing Australia"
-              }
-            ]
-          },
           {
             "type": "verse",
             "lines": [

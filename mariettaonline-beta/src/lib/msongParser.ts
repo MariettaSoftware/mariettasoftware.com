@@ -1,11 +1,25 @@
 import type { Song, SongSection, SongLine, SectionType } from '../types/song'
 
-const METADATA_TAGS = new Set(['words', 'melody', 'copyright', 'source', 'ccli', 'capo'])
+// Maps a header tag (as it appears before the colon, lowercased) to the
+// Song field it fills in. "Music" is a synonym for "Melody", and "Words
+// and Music" means one person wrote both - it gets its own field rather
+// than being split across `words`/`melody`.
+const METADATA_FIELDS: Record<string, keyof Pick<Song, 'words' | 'melody' | 'wordsAndMusic' | 'copyright' | 'source' | 'ccli' | 'capo'>> = {
+  words: 'words',
+  melody: 'melody',
+  music: 'melody',
+  'words and music': 'wordsAndMusic',
+  copyright: 'copyright',
+  source: 'source',
+  ccli: 'ccli',
+  capo: 'capo',
+}
 
 const SECTION_TAGS: Record<string, SectionType> = {
   v: 'verse',
   verse: 'verse',
   chorus: 'chorus',
+  'final chorus': 'chorus',
   refrain: 'refrain',
   bridge: 'bridge',
   coda: 'coda',
@@ -23,8 +37,13 @@ function isChordLine(line: string): boolean {
   return tokens.every((t) => CHORD_TOKEN.test(t))
 }
 
+// Tag keys can be multiple words ("Words and Music", "Final Chorus"), so
+// this allows internal spaces while still requiring the line to start
+// with letters and end at the colon.
+const TAG_LINE = /^([A-Za-z][A-Za-z ]{0,30}[A-Za-z]|[A-Za-z]):\s*(.*)$/
+
 function matchSectionTag(line: string): SectionType | undefined {
-  const m = line.trim().match(/^([A-Za-z]+):\s*$/)
+  const m = line.trim().match(/^([A-Za-z][A-Za-z ]{0,30}[A-Za-z]|[A-Za-z]):\s*$/)
   if (!m) return undefined
   return SECTION_TAGS[m[1].toLowerCase()]
 }
@@ -61,11 +80,8 @@ export function parseMsong(raw: string, fallbackTitle: string): Omit<Song, 'id' 
   const lines = raw.replace(/\r\n/g, '\n').split('\n')
   let i = 0
 
-  // Header: "Song:" tag, then title on its own line, then "Tag: value"
-  // metadata lines, ending at the first blank line.
   let title = fallbackTitle
   let number: number | undefined
-  const metadata: Record<string, string> = {}
 
   if (lines[i]?.trim().toLowerCase() === 'song:') {
     i++
@@ -78,20 +94,26 @@ export function parseMsong(raw: string, fallbackTitle: string): Omit<Song, 'id' 
       title = titleLine
     }
     i++
-
-    while (i < lines.length && lines[i].trim() !== '') {
-      const m = lines[i].match(/^([A-Za-z]+):\s*(.*)$/)
-      if (m && METADATA_TAGS.has(m[1].toLowerCase())) {
-        metadata[m[1].toLowerCase()] = m[2].trim()
-      } else {
-        break
-      }
-      i++
-    }
   }
 
-  // Skip blank lines separating the header from the body.
-  while (i < lines.length && lines[i].trim() === '') i++
+  // "Tag: value" metadata lines aren't always grouped in a header right
+  // after the title - some files instead put them as a trailing footer
+  // after the last section (after a Coda, for instance). So rather than
+  // only looking right after the title, pull metadata lines out of the
+  // whole rest of the file wherever they occur, and parse everything
+  // left over as section content.
+  const metadata: Record<string, string> = {}
+  const bodyLines: string[] = []
+  for (; i < lines.length; i++) {
+    const line = lines[i]
+    const m = line.trim() !== '' ? line.match(TAG_LINE) : null
+    const field = m && METADATA_FIELDS[m[1].toLowerCase()]
+    if (m && field) {
+      metadata[field] = m[2].trim()
+    } else {
+      bodyLines.push(line)
+    }
+  }
 
   const sections: SongSection[] = []
   let currentType: SectionType = 'verse'
@@ -105,13 +127,13 @@ export function parseMsong(raw: string, fallbackTitle: string): Omit<Song, 'id' 
     currentLines = []
   }
 
-  for (; i < lines.length; i++) {
-    const tag = matchSectionTag(lines[i])
+  for (const line of bodyLines) {
+    const tag = matchSectionTag(line)
     if (tag) {
       flush()
       currentType = tag
     } else {
-      currentLines.push(lines[i])
+      currentLines.push(line)
     }
   }
   flush()
@@ -121,6 +143,7 @@ export function parseMsong(raw: string, fallbackTitle: string): Omit<Song, 'id' 
     title,
     words: metadata.words,
     melody: metadata.melody,
+    wordsAndMusic: metadata.wordsAndMusic,
     copyright: metadata.copyright,
     source: metadata.source,
     ccli: metadata.ccli,

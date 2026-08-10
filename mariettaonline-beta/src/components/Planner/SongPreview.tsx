@@ -13,8 +13,14 @@ export function SongPreview({ song }: { song: Song | undefined }) {
           {song.title}
         </h3>
         <div className="song-preview__meta">
-          {song.words && <span>Words: {song.words}</span>}
-          {song.melody && <span>Melody: {song.melody}</span>}
+          {song.wordsAndMusic ? (
+            <span>Words and Music: {song.wordsAndMusic}</span>
+          ) : (
+            <>
+              {song.words && <span>Words: {song.words}</span>}
+              {song.melody && <span>Melody: {song.melody}</span>}
+            </>
+          )}
           {song.copyright && <span>&copy; {song.copyright}</span>}
         </div>
       </div>

@@ -17,6 +17,7 @@ export interface Song {
   title: string
   words?: string
   melody?: string
+  wordsAndMusic?: string
   copyright?: string
   source?: string
   ccli?: string
