@@ -1,1 +1,5 @@
 .DS_Store
+
+# Too large for GitHub (>100 MB) - hosted as a release asset instead.
+# See the "downloads-v1" release.
+data/downloads/Sunday School Songs Sheet Music.zip
