@@ -39,7 +39,18 @@ export function ListEditorOverlay({
               title="Click to jump to this song, double-click to remove it"
             >
               <span className="planned-list__order">{idx + 1}.</span>
-              {song.title}
+              <span className="song-list__title">{song.title}</span>
+              <button
+                type="button"
+                className="song-list__action song-list__action--remove"
+                onClick={(e) => {
+                  e.stopPropagation()
+                  onRemove(idx)
+                }}
+                aria-label={`Remove ${song.title} from the session list`}
+              >
+                &times;
+              </button>
             </li>
           ))}
           {songs.length === 0 && <li className="song-list__empty">The session list is empty.</li>}

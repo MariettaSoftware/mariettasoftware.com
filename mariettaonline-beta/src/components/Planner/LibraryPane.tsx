@@ -46,7 +46,18 @@ export function LibraryPane() {
         {songs.map((song) => (
           <li key={song.id} className="song-list__item" onDoubleClick={() => addToPlanned(song.id)} title="Double-click to add to the planned list">
             {song.number !== undefined && <span className="song-list__number">{song.number}.</span>}
-            {song.title}
+            <span className="song-list__title">{song.title}</span>
+            <button
+              type="button"
+              className="song-list__action"
+              onClick={(e) => {
+                e.stopPropagation()
+                addToPlanned(song.id)
+              }}
+              aria-label={`Add ${song.title} to the session list`}
+            >
+              +
+            </button>
           </li>
         ))}
         {songs.length === 0 && <li className="song-list__empty">No songs found.</li>}

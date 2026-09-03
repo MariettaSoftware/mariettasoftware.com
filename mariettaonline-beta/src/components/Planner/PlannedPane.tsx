@@ -28,7 +28,18 @@ export function PlannedPane() {
               title="Double-click to remove from the list"
             >
               <span className="planned-list__order">{idx + 1}.</span>
-              {song.title}
+              <span className="song-list__title">{song.title}</span>
+              <button
+                type="button"
+                className="song-list__action song-list__action--remove"
+                onClick={(e) => {
+                  e.stopPropagation()
+                  removeFromPlanned(id)
+                }}
+                aria-label={`Remove ${song.title} from the session list`}
+              >
+                &times;
+              </button>
             </li>
           )
         })}

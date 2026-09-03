@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type TouchEvent as ReactTouchEvent } from 'react'
 import { getSongById } from '../../data'
 import { usePlannerStore } from '../../state/plannerStore'
 import { useElementSize } from '../../hooks/useElementSize'
@@ -7,6 +7,7 @@ import { SlideView } from './SlideView'
 import { BlankOverlay } from './BlankOverlay'
 import { ListEditorOverlay } from './ListEditorOverlay'
 import { PresentationFooter } from './PresentationFooter'
+import { PresentationNavBar } from './PresentationNavBar'
 
 type BlankMode = 'none' | 'black' | 'white'
 
@@ -81,6 +82,57 @@ export function Presentation({ initialIndex, onExit }: { initialIndex: number; o
     setEditorFocusIndex((current) => Math.min(idx < current ? current - 1 : current, newMaxIndex))
   }
 
+  // Page navigation crosses song boundaries: going back from a song's
+  // first slide lands on the previous song's last slide, and going
+  // forward from a song's last slide moves to the next song. Shared by
+  // the arrow keys and the on-screen bar.
+  const canGoBack = slideIndex > 0 || songIndex > 0
+  const canGoForward = slideIndex < slides.length - 1 || songIndex < songs.length - 1
+
+  const goPrevSlide = () => {
+    if (slideIndex <= 0 && songIndex > 0) {
+      setSongIndex((i) => i - 1)
+      // Land on the previous song's last slide once its slides are
+      // computed - the clamp effect above corrects this.
+      setSlideIndex(Number.MAX_SAFE_INTEGER)
+    } else {
+      setSlideIndex((i) => Math.max(0, i - 1))
+    }
+  }
+
+  const goNextSlide = () => {
+    if (slideIndex >= slides.length - 1 && songIndex < songs.length - 1) {
+      setSongIndex((i) => i + 1)
+      setSlideIndex(0)
+    } else {
+      setSlideIndex((i) => Math.min(slides.length - 1, i + 1))
+    }
+  }
+
+  // Swipe left = next page, swipe right = previous page. A swipe has to be
+  // mostly horizontal and long enough that a plain tap (or a scroll in the
+  // list editor) is never mistaken for one.
+  const SWIPE_MIN_PX = 50
+  const touchStart = useRef<{ x: number; y: number } | null>(null)
+
+  const handleTouchStart = (e: ReactTouchEvent) => {
+    const t = e.touches[0]
+    touchStart.current = t ? { x: t.clientX, y: t.clientY } : null
+  }
+
+  const handleTouchEnd = (e: ReactTouchEvent) => {
+    const start = touchStart.current
+    touchStart.current = null
+    if (!start || listEditorOpen) return
+    const t = e.changedTouches[0]
+    if (!t) return
+    const dx = t.clientX - start.x
+    const dy = t.clientY - start.y
+    if (Math.abs(dx) < SWIPE_MIN_PX || Math.abs(dx) < Math.abs(dy) * 1.5) return
+    if (dx < 0) goNextSlide()
+    else goPrevSlide()
+  }
+
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (listEditorOpen) {
@@ -126,23 +178,11 @@ export function Presentation({ initialIndex, onExit }: { initialIndex: number; o
           break
         case 'ArrowUp':
           e.preventDefault()
-          if (slideIndex <= 0 && songIndex > 0) {
-            setSongIndex((i) => i - 1)
-            // Land on the previous song's last slide once its slides are
-            // computed - the clamp effect below corrects this.
-            setSlideIndex(Number.MAX_SAFE_INTEGER)
-          } else {
-            setSlideIndex((i) => Math.max(0, i - 1))
-          }
+          goPrevSlide()
           break
         case 'ArrowDown':
           e.preventDefault()
-          if (slideIndex >= slides.length - 1 && songIndex < songs.length - 1) {
-            setSongIndex((i) => i + 1)
-            setSlideIndex(0)
-          } else {
-            setSlideIndex((i) => Math.min(slides.length - 1, i + 1))
-          }
+          goNextSlide()
           break
         case ' ':
           e.preventDefault()
@@ -188,7 +228,7 @@ export function Presentation({ initialIndex, onExit }: { initialIndex: number; o
   const slide = slides[slideIndex] ?? []
 
   return (
-    <div className="presentation" ref={rootRef}>
+    <div className="presentation" ref={rootRef} onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}>
       <SlideView
         containerRef={slideContainerRef}
         slide={slide}
@@ -198,12 +238,25 @@ export function Presentation({ initialIndex, onExit }: { initialIndex: number; o
         showChords={showChords}
       />
       {blankMode === 'none' && songs.length > 0 && (
-        <PresentationFooter
-          songNumber={songIndex + 1}
-          songCount={songs.length}
-          pageNumber={slideIndex + 1}
-          pageCount={Math.max(1, slides.length)}
-        />
+        <>
+          <PresentationFooter
+            songNumber={songIndex + 1}
+            songCount={songs.length}
+            pageNumber={slideIndex + 1}
+            pageCount={Math.max(1, slides.length)}
+          />
+          <PresentationNavBar
+            songNumber={songIndex + 1}
+            songCount={songs.length}
+            pageNumber={slideIndex + 1}
+            pageCount={Math.max(1, slides.length)}
+            canGoBack={canGoBack}
+            canGoForward={canGoForward}
+            onBack={goPrevSlide}
+            onForward={goNextSlide}
+            onCancel={onExit}
+          />
+        </>
       )}
       {blankMode !== 'none' && <BlankOverlay mode={blankMode} />}
       {listEditorOpen && (
