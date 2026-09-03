@@ -254,6 +254,10 @@ export function Presentation({ initialIndex, onExit }: { initialIndex: number; o
             canGoForward={canGoForward}
             onBack={goPrevSlide}
             onForward={goNextSlide}
+            onOpenList={() => {
+              setEditorFocusIndex(songIndex)
+              setListEditorOpen(true)
+            }}
             onCancel={onExit}
           />
         </>

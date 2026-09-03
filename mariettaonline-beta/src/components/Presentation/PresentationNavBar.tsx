@@ -12,6 +12,7 @@ export function PresentationNavBar({
   canGoForward,
   onBack,
   onForward,
+  onOpenList,
   onCancel,
 }: {
   songNumber: number
@@ -22,6 +23,7 @@ export function PresentationNavBar({
   canGoForward: boolean
   onBack: () => void
   onForward: () => void
+  onOpenList: () => void
   onCancel: () => void
 }) {
   return (
@@ -54,7 +56,15 @@ export function PresentationNavBar({
       </button>
       <button
         type="button"
-        className="presentation-navbar__button presentation-navbar__button--cancel"
+        className="presentation-navbar__button presentation-navbar__button--secondary"
+        onClick={onOpenList}
+        aria-label="Open the song list"
+      >
+        List
+      </button>
+      <button
+        type="button"
+        className="presentation-navbar__button presentation-navbar__button--secondary presentation-navbar__button--cancel"
         onClick={onCancel}
         aria-label="Exit presentation"
       >
