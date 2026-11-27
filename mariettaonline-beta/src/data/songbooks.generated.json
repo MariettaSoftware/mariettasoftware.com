@@ -26360,6 +26360,136 @@
             ]
           }
         ]
+      },
+      {
+        "id": "young-peoples-songs/by-your-spirit",
+        "bookId": "young-peoples-songs",
+        "number": 357,
+        "title": "By Your Spirit",
+        "sections": [
+          {
+            "type": "verse",
+            "lines": [
+              {
+                "text": "From the oceans, through the valleys"
+              },
+              {
+                "text": "From the mainland to the shore"
+              },
+              {
+                "text": "Let Your Kingdom be awakened"
+              },
+              {
+                "text": "In the hearts of men once more"
+              },
+              {
+                "text": "Call Your children into freedom"
+              },
+              {
+                "text": "Captive souls to liberty"
+              },
+              {
+                "text": "Come awaken, Holy Spirit!"
+              },
+              {
+                "text": "Come awaken us today!"
+              }
+            ]
+          },
+          {
+            "type": "verse",
+            "lines": [
+              {
+                "text": "Love unending, grace unyielding"
+              },
+              {
+                "text": "Tender mercies from thy throne"
+              },
+              {
+                "text": "Brings the lost soul into families"
+              },
+              {
+                "text": "Calls the wayward sinner home"
+              },
+              {
+                "text": "Bring salvation, Great Redeemer"
+              },
+              {
+                "text": "Holy fire fan to flame"
+              },
+              {
+                "text": "Come restore us, come revive us"
+              },
+              {
+                "text": "Come awaken us today!"
+              }
+            ]
+          },
+          {
+            "type": "verse",
+            "lines": [
+              {
+                "text": "I will serve Thee, Precious Jesus"
+              },
+              {
+                "text": "Unto Thee I give my all"
+              },
+              {
+                "text": "Lay my hands unto thy service"
+              },
+              {
+                "text": "And my heart unto thy call"
+              },
+              {
+                "text": "Perish every fond ambition"
+              },
+              {
+                "text": "Lay aside all selfish gain"
+              },
+              {
+                "text": "All forsaken for thy glory"
+              },
+              {
+                "text": "Come awaken us today!"
+              }
+            ]
+          },
+          {
+            "type": "verse",
+            "lines": [
+              {
+                "text": "Wake, O sleeper, from your slumber!"
+              },
+              {
+                "text": "Saints awaken, come to life!"
+              },
+              {
+                "text": "Christ will rise and shine upon you"
+              },
+              {
+                "text": "In His heav'nly light divine"
+              },
+              {
+                "text": "Like the sunrise in its dawning"
+              },
+              {
+                "text": "Breaking darkness with new light"
+              },
+              {
+                "text": "Rise upon us, King of glory"
+              },
+              {
+                "text": "Come awaken us today!"
+              },
+              {
+                "text": "For Your Kingdom, For Your Glory"
+              },
+              {
+                "text": "Come awaken us today!"
+              }
+            ]
+          }
+        ]
       }
     ]
   }
